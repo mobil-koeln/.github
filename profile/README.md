@@ -3,15 +3,16 @@
        alt="mobil.koeln: Offene Daten und Werkzeuge für Mobilität in Köln. Daneben eine Karte aller Haltestellen in Köln mit dem Stadtbahnnetz in Rot.">
 </p>
 
-Wo stehen gerade KVB-Räder? Welches Parkhaus hat noch Platz? Wann kommt die nächste Bahn?
+Wo stehen gerade KVB-Räder? Welches Parkhaus hat noch Platz? Welcher Aufzug ist gestört? Wann kommt die nächste Bahn?
 Hier liegen offene Daten, Auswertungen und Werkzeuge dazu.
 
-<sub>**English:** Open data and tools for getting around Cologne: live bike-sharing and parking statistics, a departure board for your terminal, an OpenAPI description of the KVB backend, and station lists as CSV.</sub>
+<sub>**English:** Open data and tools for getting around Cologne: live statistics on bike sharing, parking, and elevator outages, a departure board for your terminal, an OpenAPI description of the KVB backend, and station lists as CSV.</sub>
 
 | Du suchst … | Repository | Format |
 | :--- | :--- | :--- |
 | Fahrten und Standorte der KVB-Räder | [**kvb-rad-analyse**](https://github.com/mobil-koeln/kvb-rad-analyse) | Grafiken, CSV |
 | Freie Plätze und Auslastung der Parkhäuser | [**koeln-parkhaus-belegung**](https://github.com/mobil-koeln/koeln-parkhaus-belegung) | Grafiken, CSV |
+| Gestörte Aufzüge und Fahrtreppen der KVB | [**kvb-aufzug-monitor**](https://github.com/mobil-koeln/kvb-aufzug-monitor) | Grafiken, CSV |
 | Abfahrten und Ankünfte im Terminal | [**moko-cli**](https://github.com/mobil-koeln/moko-cli) | CLI, TUI |
 | Die Schnittstelle hinter der KVB-App | [**kvb-api**](https://github.com/mobil-koeln/kvb-api) | OpenAPI |
 | Haltestellen mit Koordinaten und Linien | [**cologne-public-transport-stations**](https://github.com/mobil-koeln/cologne-public-transport-stations) | CSV |
@@ -20,7 +21,7 @@ Hier liegen offene Daten, Auswertungen und Werkzeuge dazu.
 
 ## Gerade in Köln
 
-Beide Karten aktualisieren sich selbst. Ein Klick führt zur ganzen Auswertung.
+Die Karten aktualisieren sich selbst. Ein Klick führt zur ganzen Auswertung.
 
 ### [KVB-Räder](https://github.com/mobil-koeln/kvb-rad-analyse)
 
@@ -38,6 +39,15 @@ Das Parkleitsystem zeigt nur den Moment. Hier entsteht die Historie dazu: wann w
 <p align="center">
   <a href="https://github.com/mobil-koeln/koeln-parkhaus-belegung"><img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/images/docs/images/auf-einen-blick.svg" width="800"
        alt="Aktuelle Zahlen zu den Parkhäusern der Kölner Innenstadt: Auslastung, freie Plätze und volle Parkhäuser"></a>
+</p>
+
+### [Aufzüge und Fahrtreppen](https://github.com/mobil-koeln/kvb-aufzug-monitor)
+
+Die KVB meldet, was jetzt gestört ist. Hier steht auch, wie lange schon: jede Störung mit Beginn, Ende und Dauer, dazu die Verfügbarkeit je Haltestelle.
+
+<p align="center">
+  <a href="https://github.com/mobil-koeln/kvb-aufzug-monitor"><img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/images/docs/images/auf-einen-blick.svg" width="800"
+       alt="Aktuelle Zahlen zu Aufzügen und Fahrtreppen der KVB: gestörte Anlagen, Verfügbarkeit der Aufzüge und längste laufende Aufzugstörung"></a>
 </p>
 
 ## Werkzeuge

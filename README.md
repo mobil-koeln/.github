@@ -11,7 +11,7 @@ Quelle der Organisationsseite [github.com/mobil-koeln](https://github.com/mobil-
 ## Pflege
 
 * **Neues öffentliches Repository:** Zeile in der Tabelle in `profile/README.md` ergänzen, bei Bedarf einen eigenen Abschnitt.
-* **Live-Karten:** Sie kommen direkt aus den `images`-Branches von `kvb-rad-analyse` und `koeln-parkhaus-belegung`. Hier läuft dafür kein Workflow.
+* **Live-Karten:** Sie kommen direkt aus den `images`-Branches von `kvb-rad-analyse`, `koeln-parkhaus-belegung` und `kvb-aufzug-monitor`. Hier läuft dafür kein Workflow.
 * **Titelbild:** `python3 scripts/banner.py` lädt die Haltestellen und schreibt das SVG neu. Es braucht nur die Standardbibliothek.
 
 Die roten Linien im Titelbild sind eine Skizze: Der Datensatz kennt keine Reihenfolge der Haltestellen, deshalb verbindet das Skript die Haltestellen je Linie auf kürzestem Weg.
