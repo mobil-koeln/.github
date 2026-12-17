@@ -1,0 +1,75 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mobil-koeln/.github/main/profile/assets/banner.svg" width="100%"
+       alt="mobil.koeln: Offene Daten und Werkzeuge für Mobilität in Köln. Daneben eine Karte aller Haltestellen in Köln mit dem Stadtbahnnetz in Rot.">
+</p>
+
+Wo stehen gerade KVB-Räder? Welches Parkhaus hat noch Platz? Wann kommt die nächste Bahn?
+Hier liegen offene Daten, Auswertungen und Werkzeuge dazu.
+
+<sub>**English:** Open data and tools for getting around Cologne: live bike-sharing and parking statistics, a departure board for your terminal, an OpenAPI description of the KVB backend, and station lists as CSV.</sub>
+
+| Du suchst … | Repository | Format |
+| :--- | :--- | :--- |
+| Fahrten und Standorte der KVB-Räder | [**kvb-rad-analyse**](https://github.com/mobil-koeln/kvb-rad-analyse) | Grafiken, CSV |
+| Freie Plätze und Auslastung der Parkhäuser | [**koeln-parkhaus-belegung**](https://github.com/mobil-koeln/koeln-parkhaus-belegung) | Grafiken, CSV |
+| Abfahrten und Ankünfte im Terminal | [**moko-cli**](https://github.com/mobil-koeln/moko-cli) | CLI, TUI |
+| Die Schnittstelle hinter der KVB-App | [**kvb-api**](https://github.com/mobil-koeln/kvb-api) | OpenAPI |
+| Haltestellen mit Koordinaten und Linien | [**cologne-public-transport-stations**](https://github.com/mobil-koeln/cologne-public-transport-stations) | CSV |
+| Links zu den Infoseiten der KVB-Haltestellen | [**kvb-station-infos**](https://github.com/mobil-koeln/kvb-station-infos) | CSV |
+| Installation über Homebrew | [**homebrew-tap**](https://github.com/mobil-koeln/homebrew-tap) | Formula |
+
+## Gerade in Köln
+
+Beide Karten aktualisieren sich selbst. Ein Klick führt zur ganzen Auswertung.
+
+### [KVB-Räder](https://github.com/mobil-koeln/kvb-rad-analyse)
+
+Alle fünf Minuten die Position jedes abgestellten Rads: welche am meisten fahren, wo sie stehen und wann gefahren wird.
+
+<p align="center">
+  <a href="https://github.com/mobil-koeln/kvb-rad-analyse"><img src="https://raw.githubusercontent.com/mobil-koeln/kvb-rad-analyse/images/docs/images/auf-einen-blick.svg" width="800"
+       alt="Aktuelle Zahlen zu den KVB-Rädern: Räder im Feed, Fahrten heute, gefahrene Strecke und Durchschnittstempo"></a>
+</p>
+
+### [Parkhäuser](https://github.com/mobil-koeln/koeln-parkhaus-belegung)
+
+Das Parkleitsystem zeigt nur den Moment. Hier entsteht die Historie dazu: wann welches Parkhaus voll wird und was Weihnachtsmarkt, Karneval oder Messe ausmachen.
+
+<p align="center">
+  <a href="https://github.com/mobil-koeln/koeln-parkhaus-belegung"><img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/images/docs/images/auf-einen-blick.svg" width="800"
+       alt="Aktuelle Zahlen zu den Parkhäusern der Kölner Innenstadt: Auslastung, freie Plätze und volle Parkhäuser"></a>
+</p>
+
+## Werkzeuge
+
+### [moko](https://github.com/mobil-koeln/moko-cli)
+
+Abfahrtstafel fürs Terminal, vom ICE bis zur Straßenbahn: Verspätungen, Fahrtverlauf und Wagenreihung in Echtzeit, auf Wunsch als JSON.
+
+```sh
+brew install mobil-koeln/tap/moko
+```
+
+<p align="center">
+  <a href="https://github.com/mobil-koeln/moko-cli"><img src="https://raw.githubusercontent.com/mobil-koeln/moko-cli/main/documentation/moko-cli-screenshot.png" width="800"
+       alt="moko im Terminal: links die Haltestellensuche, rechts die Abfahrten der Linie 4 an der Keupstraße mit Verspätungen und Fahrtverlauf"></a>
+</p>
+
+### [KVB API](https://github.com/mobil-koeln/kvb-api)
+
+Inoffizielle OpenAPI-Beschreibung der Schnittstelle hinter der KVB-App: Haltestellen, Abfahrten, Verbindungen und Sharing. Die Abfragen brauchen keine Anmeldung.
+
+```sh
+curl "https://kvb.mobilesticket.de/openapi/v2/journey/700/locations?q=Neumarkt&type=S&limit=10"
+```
+
+## Datensätze
+
+* [**cologne-public-transport-stations**](https://github.com/mobil-koeln/cologne-public-transport-stations): 841 Haltestellen mit Koordinaten und den Linien von Bus, Stadtbahn, S-Bahn und Regionalzug. Aus diesen Daten ist die Karte ganz oben gezeichnet.
+* [**kvb-station-infos**](https://github.com/mobil-koeln/kvb-station-infos): 916 KVB-Haltestellen mit Link zur jeweiligen Infoseite.
+
+Beide Listen haben den Stand Januar 2022.
+
+---
+
+<sub>Private Projekte ohne Verbindung zur KVB, zur Deutschen Bahn, zu nextbike oder zur Stadt Köln. Fehler gefunden oder eine Idee? Am besten als Issue im jeweiligen Repository.</sub>
