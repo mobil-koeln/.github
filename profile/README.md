@@ -8,13 +8,14 @@ Hier liegen offene Daten, Auswertungen und Werkzeuge dazu.
 
 <p align="center"><a href="https://to.messeb.com/contact"><img src="https://img.shields.io/badge/-messingfeld-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn: messingfeld"></a></p>
 
-<sub>**English:** Open data and tools for getting around Cologne: live statistics on bike sharing, parking, and elevator outages, a map of parking fines since 2015, a departure board for your terminal, an OpenAPI description of the KVB backend, and station lists as CSV.</sub>
+<sub>**English:** Open data and tools for getting around Cologne: live statistics on bike sharing, parking, and elevator outages, the city budget from 2014 to 2031 as a dashboard, a map of parking fines since 2015, a departure board for your terminal, an OpenAPI description of the KVB backend, and station lists as CSV.</sub>
 
 | Du suchst … | Repository | Format |
 | :--- | :--- | :--- |
 | Fahrten und Standorte der KVB-Räder | [**kvb-rad-analyse**](https://github.com/mobil-koeln/kvb-rad-analyse) | Grafiken, CSV |
 | Freie Plätze und Auslastung der Parkhäuser | [**koeln-parkhaus-belegung**](https://github.com/mobil-koeln/koeln-parkhaus-belegung) | Grafiken, CSV |
 | Gestörte Aufzüge und Fahrtreppen der KVB | [**kvb-aufzug-monitor**](https://github.com/mobil-koeln/kvb-aufzug-monitor) | Grafiken, CSV |
+| Woher Köln sein Geld hat und wofür es ausgegeben wird | [**koeln-haushalt**](https://github.com/mobil-koeln/koeln-haushalt) | Dashboard, CSV |
 | Verwarnungen wegen Falschparkens seit 2015 | [**koeln-falschparker-atlas**](https://github.com/mobil-koeln/koeln-falschparker-atlas) | Karte, Grafiken, CSV |
 | Abfahrten und Ankünfte im Terminal | [**moko-cli**](https://github.com/mobil-koeln/moko-cli) | CLI, TUI |
 | Die Schnittstelle hinter der KVB-App | [**kvb-api**](https://github.com/mobil-koeln/kvb-api) | OpenAPI |
@@ -51,6 +52,15 @@ Die KVB meldet, was jetzt gestört ist. Hier steht auch, wie lange schon: jede S
 <p align="center">
   <a href="https://github.com/mobil-koeln/kvb-aufzug-monitor"><img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/images/docs/images/auf-einen-blick.svg" width="800"
        alt="Aktuelle Zahlen zu Aufzügen und Fahrtreppen der KVB: gestörte Anlagen, Verfügbarkeit der Aufzüge und längste laufende Aufzugstörung"></a>
+</p>
+
+### [Haushalt](https://github.com/mobil-koeln/koeln-haushalt)
+
+Die Stadt veröffentlicht ihre Haushaltspläne seit 2019 nur als PDF. Hier sind sie ausgelesen, von 2014 bis 2031: woher das Geld kommt (Steuern, Land, Gebühren), wohin es geht, ein Steckbrief je Produktgruppe mit Kennzahlen und alle Investitionen, als [interaktives Dashboard](https://mobil-koeln.github.io/koeln-haushalt/).
+
+<p align="center">
+  <a href="https://mobil-koeln.github.io/koeln-haushalt/"><img src="https://raw.githubusercontent.com/mobil-koeln/koeln-haushalt/main/docs/social.png" width="800"
+       alt="Haushalt Köln: woher die Stadt ihr Geld hat und wofür sie es ausgibt, als offene Daten von 2014 bis 2031"></a>
 </p>
 
 ### [Falschparker](https://github.com/mobil-koeln/koeln-falschparker-atlas)
