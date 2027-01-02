@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="60" viewBox="0 0 468 60" role="img" aria-label="live.mobil.koeln: Bahnen und Züge in Köln live auf der Karte">
+<style>
+.tram{animation:r 16s linear -7.5s infinite}
+.train{animation:l 20s linear -10s infinite}
+.dot{animation:p 2s ease-in-out infinite}
+.hand{animation:h 4s ease-in-out infinite}
+.ring{opacity:0;animation:k 4s ease-out infinite}
+@keyframes h{0%,100%{transform:translate(9px,7px)}35%,75%{transform:none}45%{transform:scale(.82)}55%{transform:none}}
+@keyframes k{0%,44%{opacity:0;transform:scale(.3)}46%{opacity:1;transform:scale(.4)}65%,100%{opacity:0;transform:scale(1.3)}}
+@keyframes r{from{transform:translateX(150px)}to{transform:translateX(475px)}}
+@keyframes l{from{transform:translateX(475px)}to{transform:translateX(130px)}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.tram,.train,.dot,.hand,.ring{animation:none}}
+</style>
+<defs>
+<clipPath id="c"><rect width="468" height="60" rx="6"/></clipPath>
+<linearGradient id="f"><stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#161B22" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="468" height="60" fill="#161B22"/>
+<path d="M240 29.5H468M240 54.5H468" stroke="#4A525D" stroke-width="2"/>
+<g transform="translate(0 8.5)"><g class="tram" transform="translate(305 0)"><path d="M4 2H45V17H0V8Q0 2 4 2Z" fill="#E2001A"/><path d="M47 2H88Q92 2 92 8V17H47Z" fill="#E2001A"/><path d="M45 4h2v12h-2z" fill="#8F1620"/><path d="M66 2l4-4 4 4" fill="none" stroke="#9AA4B2"/><rect x="3" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="12" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="21" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="34" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="50" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="59" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="72" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="81" y="5" width="7" height="5" rx="1" fill="#161B22"/><circle cx="8" cy="18" r="2" fill="#9AA4B2"/><circle cx="37" cy="18" r="2" fill="#9AA4B2"/><circle cx="55" cy="18" r="2" fill="#9AA4B2"/><circle cx="84" cy="18" r="2" fill="#9AA4B2"/></g></g>
+<g transform="translate(0 33.5)"><g class="train" transform="translate(300 0)"><path d="M8 2H59V17H0V12Q2 2 8 2Z" fill="#F0F3F6"/><path d="M61 2H112Q118 2 120 12V17H61Z" fill="#F0F3F6"/><path d="M0 13H59V17H0ZM61 13H120V17H61Z" fill="#E2001A"/><path d="M59 4h2v12h-2z" fill="#6B7480"/><path d="M30 2l4-4 4 4" fill="none" stroke="#9AA4B2"/><rect x="6" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="17" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="28" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="39" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="49" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="64" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="74" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="85" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="96" y="5" width="7" height="5" rx="1" fill="#161B22"/><rect x="107" y="5" width="7" height="5" rx="1" fill="#161B22"/><circle cx="9" cy="18" r="2" fill="#9AA4B2"/><circle cx="50" cy="18" r="2" fill="#9AA4B2"/><circle cx="70" cy="18" r="2" fill="#9AA4B2"/><circle cx="111" cy="18" r="2" fill="#9AA4B2"/></g></g>
+<rect x="240" width="40" height="60" fill="url(#f)"/>
+<rect width="241" height="60" fill="#161B22"/>
+<rect width="5" height="60" fill="#E2001A"/>
+<g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<text x="18" y="30" font-size="25" font-weight="700" fill="#FFFFFF" textLength="200" lengthAdjust="spacingAndGlyphs">live.mobil.koeln</text>
+<circle class="dot" cx="22.500" cy="45" r="4" fill="#FF4D5E"/>
+<text x="33" y="49" font-size="12.500" fill="#C9D1D9">Bahnen und Züge live in Köln</text>
+</g>
+<g transform="translate(213 27)">
+<circle class="ring" r="11" fill="none" stroke="#FF4D5E" stroke-width="2"/>
+<path class="hand" d="M0 0V20L4.700 15.700L8 23.500L11.800 21.900L8.500 14.300H14.800Z" fill="#FFFFFF" stroke="#161B22" stroke-width="1.500" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
